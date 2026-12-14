@@ -31,7 +31,7 @@ public class pet {
 
 		updateanexistingpet requestdata = pet_test_data();
 		Response response = pet.updateanexistingpet(requestdata);
-
+		System.out.println("response is ->"+response.asPrettyString());
 		updateanexistingpet expectedresponse = response.as(updateanexistingpet.class);
 		validation.validate_Schema(response, "pet.json");
 		validation.statuscode(response, 200);
@@ -53,7 +53,7 @@ public class pet {
 	}
 
 
-	//@Test(description = "Add a new pet to the store")
+	@Test(description = "Add a new pet to the store")
 	public void add_a_new_pet() {
 
 		updateanexistingpet requestdata = add_new_pet();
@@ -80,7 +80,7 @@ public class pet {
 		validation.validate_header_value(response, "Access-Control-Allow-Origin", "*");
 	}
 
-	//@Test(description = "find pets by status")
+	@Test(description = "find pets by status")
 	public void find_pets_by_status() {
 
 		Response response = pet.findpetsbystatus("status", "available");
@@ -97,7 +97,7 @@ public class pet {
 		validation.validate_header_value(response, "Access-Control-Allow-Origin", "*");
 	}
 
-	//@Test(description = "find by tags")
+	@Test(description = "find by tags")
 	public void find_pet_by_tags() {
 
 		Response response = pet.findpetsbytags("tags", "string");
@@ -119,7 +119,7 @@ public class pet {
 
 	}
 
-	//@Test(description = "find pet by id")
+	@Test(description = "find pet by id")
 	public void find_pet_by_id() {
 
 		Response response = pet.findpetsbyId(3);
@@ -140,7 +140,7 @@ public class pet {
 		validation.validate_header_value(response, "Access-Control-Allow-Origin", "*");
 	}
 
-	//@Test(description = "update pet by id")
+	@Test(description = "update pet by id")
 	public void update_pet_by_id() {
 
 		Response response = pet.updateexistingdatawithnewdata("Anirudh", "available", 3);
@@ -155,7 +155,7 @@ public class pet {
 		validation.validate_header_value(response, "Access-Control-Allow-Origin", "*");
 	}
 
-	//@Test(description = "upload pet image ")
+	@Test(description = "upload pet image ")
 	public void upload_pet_image() {
 		File file = new File(
 				"C:/Users/91807/Desktop/vecteezy_a-colorful-cat-wearing-headphones-and-glasses_60236190.png");
