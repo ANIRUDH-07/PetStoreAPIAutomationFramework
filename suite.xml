@@ -4,7 +4,7 @@
   <test thread-count="5" name="Default test(failed)">
     <classes>
       <class name="com.api.tests.pet.pet">
-      </class> <!-- com.api.tests.pet.pet -->
+      </class>
     </classes>
-  </test> <!-- Default test(failed) -->
-</suite> <!-- Failed suite [Default suite] -->
+  </test> 
+</suite> 
