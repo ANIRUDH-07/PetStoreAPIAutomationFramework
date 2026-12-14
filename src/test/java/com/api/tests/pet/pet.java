@@ -31,7 +31,7 @@ public class pet {
 
 		updateanexistingpet requestdata = pet_test_data();
 		Response response = pet.updateanexistingpet(requestdata);
-		System.out.println("response is ->"+response.asPrettyString());
+		//System.out.println("response is ->"+response.asPrettyString());
 		updateanexistingpet expectedresponse = response.as(updateanexistingpet.class);
 		validation.validate_Schema(response, "pet.json");
 		validation.statuscode(response, 200);
